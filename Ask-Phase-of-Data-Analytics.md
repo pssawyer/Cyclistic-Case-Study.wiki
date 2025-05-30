@@ -36,7 +36,7 @@ The question encompasses the business task or problem very well, but we can brea
 2. Cyclistic Executive Team
 3. Marketing Data Analytics Team
 4. All Cyclistic employees
-  - Everyone at the company has a stake in the success of our data analysis, to continue to grow the company and provide greater success for every employee.
+  - Everyone at the company has a stake in the success of the marketing data analytics' team's data analysis, to continue to grow the company and provide greater success for every employee.
 
 #### Data source description
 We were provided with two CSV files for Q1 rides in 2019 and Q1 rides in 2020 for the [Divvy AWS S3 repository](https://divvy-tripdata.s3.amazonaws.com/index.html) as part of the case study materials provided from the [Google Data Analytics Professional Certificate program on Coursera](https://www.coursera.org/professional-certificates/google-data-analytics). 
