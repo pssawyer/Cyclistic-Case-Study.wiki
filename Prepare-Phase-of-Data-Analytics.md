@@ -7,5 +7,6 @@
 ### Steps I took to prepare the provided data:
 1. Examine the data sets to determine the schema for each provided CSV file.
     - The 2019 Q1 and 2020 Q1 schema are different as there are different variable names and there is one more variable in the 2020 CSV than the 2019 CSV. 
+    - The 2019 Q1 CSV contains the following columns: 
 
 
